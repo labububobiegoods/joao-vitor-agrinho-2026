@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Agro<span>Sustentável</span></div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#pilares">Pilares</a></li>
+                <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <p>O equilíbrio perfeito entre a alta produtividade e a preservação do meio ambiente.</p>
+            <a href="#pilares" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="pilares" class="container">
+        <h2 class="section-title">Os Motores do Nosso Campo</h2>
+        <div class="grid">
+            
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1592982537447-6f2a6a0c7c18?auto=format&fit=crop&q=80&w=600" alt="Tecnologia no Agronegócio">
+                <div class="card-body">
+                    <h3>Grande Agronegócio</h3>
+                    <p>Responsável pela alta tecnologia, exportação e segurança alimentar em grande escala. O agro moderno utiliza drones, GPS e análise de dados para produzir mais gastando menos recursos.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&q=80&w=600" alt="Agricultura Familiar">
+                <div class="card-body">
+                    <h3>Agricultura Familiar</h3>
+                    <p>A base da alimentação brasileira. Responde pela maior parte dos alimentos frescos que chegam à nossa mesa, promovendo o desenvolvimento local e a biodiversidade de culturas.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="sustentabilidade" class="sustentabilidade-section">
+        <div class="container text-center">
+            <h2>Práticas Reais de Equilíbrio</h2>
+            <p>Clique nos botões abaixo para ver como a tecnologia e a natureza trabalham juntas.</p>
+            
+            <div class="tab-buttons">
+                <button class="tab-btn active" onclick="mudarAba('plantio')">Plantio Direto</button>
+                <button class="tab-btn" onclick="mudarAba('reuso')">Reuso de Água</button>
+                <button class="tab-btn" onclick="mudarAba('energia')">Energia Limpa</button>
+            </div>
+
+            <div id="tab-conteudo" class="tab-content">
+                <h3>Plantio Direto</h3>
+                <p>Técnica que cultiva a terra sem arar, mantendo a palha do cultivo anterior. Isso protege o solo contra erosão e retém mais água e nutrientes.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Agro Sustentável. Cultivando o futuro de forma consciente.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
